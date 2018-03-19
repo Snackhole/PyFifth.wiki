@@ -1,7 +1,7 @@
 # Overview
 The Creature Data Utility mode is a small editor for opening and saving Creature files (.crea).  Most of the time, you won't use this unless you need to keep and edit various .crea files as templates for putting together encounters.  It essentially serves as an equivalent to a creature's stat block.
 
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Creature%20Data%20Utility.png)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Creature%20Data%20Utility.png)
 
 Using it is pretty simple.  Type and save.
 
@@ -17,4 +17,4 @@ In the Encounter Manager mode, you can set creature stats per entry in the Initi
 In the NPC Sheet mode, the Creature Data Utility interface is part of the main window, on the left.  It has the following additional functionality:
 
 * Current HP:  Right-click to damage.  Shift+right-click to heal.  This takes Temp HP and Max HP into account.
-* Ability Score Modifiers and Proficiency Bonus:  Scroll the mouse wheel or type to change a modifier.  These get used in calculating the stat modifiers for the preset rolls in the [Dice Roller](https://github.com/PyFifth/pyfifth/wiki/Dice-Roller).
+* Ability Score Modifiers and Proficiency Bonus:  Scroll the mouse wheel or type to change a modifier.  These get used in calculating the stat modifiers for the preset rolls in the [Dice Roller](https://github.com/Snackhole/PyFifth/wiki/Dice-Roller).
