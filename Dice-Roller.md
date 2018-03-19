@@ -1,7 +1,7 @@
 # Overview
 The Dice Roller mode does what it says:  Rolls dice.
 
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Dice%20Roller.png)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Dice%20Roller.png)
 
 You can type whatever roll you like into the text entry boxes, or you can use the mouse wheel to increase or decrease each field.  The type of die you roll will change between d4, d6, d8, d10, d12, d20, and d100 using the mouse wheel.  Other die types can be specified by typing, like d3 or d17 or any other positive integer.  For example, rolling three six-sided dice and adding one would be input as 3d6+1
 
@@ -23,13 +23,13 @@ The Dice Roller mode interface also shows up in the Character Sheet, NPC Sheet, 
 
 In both the Character Sheet and NPC Sheet modes, you can no longer directly type a preset roll's modifier.  Instead, left-clicking the modifier field will open a menu to set calculation parameters for the modifier.  (The Character Sheet mode will prompt you to set a level and ability scores first, if you haven't already.)
 
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Preset%20Roll%20Stat%20Modifier.png)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Preset%20Roll%20Stat%20Modifier.png)
 
 Using this menu, you can add and subtract an arbitrary proportion of a character or NPC's ability modifiers and proficiency bonus to the calculated modifier, by multiplying them by the entered number.  Non-integer results of this multiplication are rounded down, unless you tick the Round Up box, and the values can't exceed any Min or Max you set.  Finally, the manual bonus field is added to the result.
 
 For example, to calculate the modifier for a +1 longsword attack with which you are proficient, you would typically input the following:
 
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Preset%20Roll%20Stat%20Modifier%20Example%20Values.png)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Preset%20Roll%20Stat%20Modifier%20Example%20Values.png)
 
 The modifier would thus be equal to ((1 x Strength Mod) + (1 x Proficiency Bonus) + 1).  With a Strength modifier of +3 and a proficiency bonus of +2, the result would be +6, which is what would show up in the preset roll's modifier field once you click submit.  If any of the values used in a modifier's calculation change, the modifier will also change accordingly every time you activate the command to update the mode's calculated statistics.
 
