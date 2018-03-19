@@ -1,9 +1,9 @@
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Header.png)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Header.png)
 
 # Overview
 PyFifth is a single app for 5th Edition Dungeons and Dragons with multiple modes.  When you first start the program, you'll be prompted to select a mode:
 
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Select%20Mode.PNG)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Select%20Mode.PNG)
 
 Each mode is described in its own page on the wiki, though some (like the Dice Roller mode) also show up in other modes, sometimes with extended functionality.  To open multiple modes at once, just run the app as many times as you need to.
 
@@ -16,28 +16,28 @@ These tools are not intended for beginners to the game.  They do not explain the
 # Installation and Compatibility
 PyFifth was written, tested, and frozen in Python 3.6.3 on Windows 10.  As such, there are two ways to run PyFifth.
 
-The default way is to just download a .zip file of the desired version from the [releases page](https://github.com/PyFifth/pyfifth/releases), unzip it to any directory on a Windows 10 computer, and run the .exe.  This may or may not also work on Windows 7 and earlier; I have personally seen it work on one Windows 7 machine, but I'm also aware of an issue between the method used to freeze the script and certain Windows libraries that can cause code frozen on Windows 10 to only run on Windows 10.  Your mileage may vary there.
+The default way is to just download a .zip file of the desired version from the [releases page](https://github.com/Snackhole/PyFifth/releases), unzip it to any directory on a Windows 10 computer, and run the .exe.  This may or may not also work on Windows 7 and earlier; I have personally seen it work on one Windows 7 machine, but I'm also aware of an issue between the method used to freeze the script and certain Windows libraries that can cause code frozen on Windows 10 to only run on Windows 10.  Your mileage may vary there.
 
 The alternative way is to download the .pyw file of the desired version from the releases page, install Python 3.6.3, and run the script with that version of Python.  Python can run on almost any desktop operating system, and many have it preinstalled, though probably not the exact version PyFifth was written in.  Where I was aware of a compatibility issue on Apple and Linux systems, I tried to make it work to the best of my knowledge, but I have neither the means nor the desire to test on those platforms, and so can make no promises.
 
 If you try to run PyFifth on a different version of Python or on an OS different from Windows 10, you're in uncharted territory, but chances are good it can be made to work even if you encounter issues, assuming you know enough about Python to troubleshoot and modify the script in the context of your system.  Or know someone else who knows how to, I suppose.  (Or take it as a learning opportunity!)
 
 # Modes
-[Character Sheet](https://github.com/PyFifth/pyfifth/wiki/Character-Sheet)
+[Character Sheet](https://github.com/Snackhole/PyFifth/wiki/Character-Sheet)
 
-[Dice Roller](https://github.com/PyFifth/pyfifth/wiki/Dice-Roller)
+[Dice Roller](https://github.com/Snackhole/PyFifth/wiki/Dice-Roller)
 
-[Encounter Manager](https://github.com/PyFifth/pyfifth/wiki/Encounter-Manager)
+[Encounter Manager](https://github.com/Snackhole/PyFifth/wiki/Encounter-Manager)
 
-[Compact Initiative Order](https://github.com/PyFifth/pyfifth/wiki/Compact-Initiative-Order)
+[Compact Initiative Order](https://github.com/Snackhole/PyFifth/wiki/Compact-Initiative-Order)
 
-[NPC Sheet](https://github.com/PyFifth/pyfifth/wiki/NPC-Sheet)
+[NPC Sheet](https://github.com/Snackhole/PyFifth/wiki/NPC-Sheet)
 
-[Creature Data Utility](https://github.com/PyFifth/pyfifth/wiki/Creature-Data-Utility)
+[Creature Data Utility](https://github.com/Snackhole/PyFifth/wiki/Creature-Data-Utility)
 
-[Coin Calculator](https://github.com/PyFifth/pyfifth/wiki/Coin-Calculator)
+[Coin Calculator](https://github.com/Snackhole/PyFifth/wiki/Coin-Calculator)
 
 # Miscellaneous Info
-[File Types](https://github.com/PyFifth/pyfifth/wiki/File-Types)
+[File Types](https://github.com/Snackhole/PyFifth/wiki/File-Types)
 
-[Tips](https://github.com/PyFifth/pyfifth/wiki/Tips)
+[Tips](https://github.com/Snackhole/PyFifth/wiki/Tips)
