@@ -1,14 +1,14 @@
 # Tooltips
 Whenever you see an element of the interface that is the same color as a button but is not a button, mouse over it.  A message will display in the status bar at the bottom describing additional functionality for that element.  For example:
 
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Tooltip%20Example.png)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Tooltip%20Example.png)
 
 (The mouse cursor is not visible in this screenshot, but it is over the die type field.)
 
 # Scrolling Text Boxes
 Type an asterisk (*) at the beginning of a line in a scrolling text box to indent the line.  This can be done up to ten times:
 
-![](https://github.com/PyFifth/pyfifth/blob/master/Wiki%20Images/Indents.png)
+![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Indents.png)
 
 # Scrolling Lists, Drop Down Menus, and Scrolling Text Boxes
 Some fields in a scrolling list are drop down menus or scrolling text boxes.  You cannot use the mousewheel to scroll while your mouse cursor is over these fields; instead, the value of the drop down menu will change or the text box will scroll.
