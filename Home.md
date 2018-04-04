@@ -4,8 +4,8 @@
 |:-:|
 |[Overview](#overview)|
 |[Installation and Compatibility](#installation-and-compatibility)|
-|[Modes](#Modes)|
-|[Miscellaneous Info](#Miscellaneous-Info)|
+|[Modes](#modes)|
+|[Miscellaneous Info](#miscellaneous-info)|
 
 # [Overview](#overview)
 PyFifth is a single app for 5th Edition Dungeons and Dragons with multiple modes.  When you first start the program, you'll be prompted to select a mode:
@@ -29,7 +29,7 @@ The alternative way is to download the .pyw file of the desired version from the
 
 If you try to run PyFifth on a different version of Python or on an OS different from Windows 10, you're in uncharted territory, but chances are good it can be made to work even if you encounter issues, assuming you know enough about Python to troubleshoot and modify the script in the context of your system.  Or know someone else who knows how to, I suppose.  (Or take it as a learning opportunity!)
 
-# Modes
+# [Modes](#modes)
 [Character Sheet](https://github.com/Snackhole/PyFifth/wiki/Character-Sheet)
 
 [Hoard Sheet](https://github.com/Snackhole/PyFifth/wiki/Hoard-Sheet)
@@ -46,7 +46,7 @@ If you try to run PyFifth on a different version of Python or on an OS different
 
 [Coin Calculator](https://github.com/Snackhole/PyFifth/wiki/Coin-Calculator)
 
-# Miscellaneous Info
+# [Miscellaneous Info](#miscellaneous-info)
 [File Types](https://github.com/Snackhole/PyFifth/wiki/File-Types)
 
 [Tips](https://github.com/Snackhole/PyFifth/wiki/Tips)
