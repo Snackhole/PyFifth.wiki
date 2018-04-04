@@ -7,7 +7,7 @@
 |[Modes](#Modes)|
 |[Miscellaneous Info](#Miscellaneous-Info)|
 
-# [Overview](#Overview)
+# [Overview](#overview)
 PyFifth is a single app for 5th Edition Dungeons and Dragons with multiple modes.  When you first start the program, you'll be prompted to select a mode:
 
 ![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Select%20Mode.PNG)
@@ -20,7 +20,7 @@ One of the goals of PyFifth is to balance flexibility and convenience.  Given th
 
 These tools are not intended for beginners to the game.  They do not explain the rules in any way and do not guide character or encounter creation beyond having boxes to tick and put text in.  I made the app as a hobby in the process of learning Python (and programming in general) for my own use at the game table, and this repository will reflect those priorities.  If you want more features, feel free to suggest them, but I make no promises as to their implementation.  The same goes for bug reports and compatibility; if I can't reproduce the bug or if I don't think it's a big deal, it's up to you or someone else to fix for yourself.  In other words, support for this repository and its releases extends only so far as any issues impact my own use of it and the energy I want to put into fixing it and improving it.  I share this code just so that people can use it as they will, as-is.
 
-# [Installation and Compatibility](#Installation and Compatibility)
+# [Installation and Compatibility](#installation-and-compatibility)
 PyFifth was written, tested, and frozen in Python 3.6.3 on Windows 10.  As such, there are two ways to run PyFifth.
 
 The default way is to just download a .zip file of the desired version from the [releases page](https://github.com/Snackhole/PyFifth/releases), unzip it to any directory on a Windows 10 computer, and run the .exe.  This may or may not also work on Windows 7 and earlier; I have personally seen it work on one Windows 7 machine, but I'm also aware of an issue between the method used to freeze the script and certain Windows libraries that can cause code frozen on Windows 10 to only run on Windows 10.  Your mileage may vary there.
