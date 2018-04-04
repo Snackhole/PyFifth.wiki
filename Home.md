@@ -25,6 +25,8 @@ If you try to run PyFifth on a different version of Python or on an OS different
 # Modes
 [Character Sheet](https://github.com/Snackhole/PyFifth/wiki/Character-Sheet)
 
+[Hoard Sheet](https://github.com/Snackhole/PyFifth/wiki/Hoard-Sheet)
+
 [Dice Roller](https://github.com/Snackhole/PyFifth/wiki/Dice-Roller)
 
 [Encounter Manager](https://github.com/Snackhole/PyFifth/wiki/Encounter-Manager)
