@@ -1,5 +1,12 @@
 ![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Header.png)
 
+|Contents|
+|:-:|
+|[Overview](#Overview)|
+|[Installation and Compatibility](#Installation-and-Compatibility)|
+|[Modes](#Modes)|
+|[Miscellaneous Info](#Miscellaneous-Info)|
+
 # Overview
 PyFifth is a single app for 5th Edition Dungeons and Dragons with multiple modes.  When you first start the program, you'll be prompted to select a mode:
 
