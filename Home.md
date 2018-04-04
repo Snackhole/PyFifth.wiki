@@ -7,7 +7,7 @@
 |[Modes](#Modes)|
 |[Miscellaneous Info](#Miscellaneous-Info)|
 
-# Overview
+# [Overview](#Overview)
 PyFifth is a single app for 5th Edition Dungeons and Dragons with multiple modes.  When you first start the program, you'll be prompted to select a mode:
 
 ![](https://github.com/Snackhole/PyFifth/blob/master/Wiki%20Images/Select%20Mode.PNG)
