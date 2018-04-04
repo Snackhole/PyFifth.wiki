@@ -7,7 +7,7 @@ PyFifth is a single app for 5th Edition Dungeons and Dragons with multiple modes
 
 Each mode is described in its own page on the wiki, though some (like the Dice Roller mode) also show up in other modes, sometimes with extended functionality.  To open multiple modes at once, just run the app as many times as you need to.
 
-The color of buttons is important.  If you see something that isn't a button, but is the same light tan color as a button, that means it can be interacted with in a non-standard way, and there should be a tooltip in the status bar of the app explaining what you can do.  When in doubt about how to accomplish something or what you can do with the app, consult the documentation, and when in further doubt, feel free to ask questions.
+The color of buttons is important.  If you see something that isn't a button, but is the same light tan color as a button, that means it can be interacted with in a non-standard way, and if you hover over it a tooltip should appear explaining what you can do.  When in doubt about how to accomplish something or what you can do with the app, consult the documentation, and when in further doubt, feel free to ask questions.
 
 One of the goals of PyFifth is to balance flexibility and convenience.  Given the choice between encoding a specific rule as a special case and just having an interface that can handle as much as possible, PyFifth generally goes for the latter option.  As a result, it essentially is a fancy notepad that does some fairly universal game-related math for you.  This helps with making it compatible with future rules and with homebrew rules.
 
