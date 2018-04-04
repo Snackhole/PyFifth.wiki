@@ -1,4 +1,3 @@
-
 |Quick Links|
 |:-:|
 |[Home](https://github.com/Snackhole/PyFifth/wiki)|
