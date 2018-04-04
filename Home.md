@@ -2,7 +2,7 @@
 
 |Contents|
 |:-:|
-|[Overview](#Overview)|
+|[Overview](#Home#Overview)|
 |[Installation and Compatibility](#Installation-and-Compatibility)|
 |[Modes](#Modes)|
 |[Miscellaneous Info](#Miscellaneous-Info)|
